@@ -1,0 +1,22 @@
+
+
+
+  haroon_bot_description
+  1.0.0
+  Custom differential drive robot URDF with LiDAR, SLAM Toolbox config, and Nav2 launch files for ROS2 Humble simulation in Gazebo.
+  Mohammed Haroon Khan
+  Apache-2.0
+
+  ament_cmake
+  robot_state_publisher
+  joint_state_publisher
+  rviz2
+  slam_toolbox
+
+  ament_lint_auto
+  ament_lint_common
+
+  
+    ament_cmake
+  
+

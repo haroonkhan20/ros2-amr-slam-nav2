@@ -1,0 +1,21 @@
+
+
+
+  robot_py
+  1.0.0
+  ROS2 Python node for robot status publishing and base robot control logic.
+  Mohammed Haroon Khan
+  Apache-2.0
+
+  rclpy
+  std_msgs
+
+  ament_copyright
+  ament_flake8
+  ament_pep257
+  python3-pytest
+
+  
+    ament_python
+  
+
