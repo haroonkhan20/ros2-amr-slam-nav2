@@ -19,3 +19,6 @@ slam_toolbox:
 
     use_scan_matching: true
     use_scan_barycenter: true
+# SLAM Toolbox Config Notes
+# scan_topic must match LiDAR plugin topic_name in URDF
+# use_sim_time: true required when running with Gazebo
