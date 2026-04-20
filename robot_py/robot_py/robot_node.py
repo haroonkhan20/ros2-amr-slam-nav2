@@ -21,3 +21,7 @@ def main(args=None):
     rclpy.spin(node)
     node.destroy_node()
     rclpy.shutdown()
+
+# v1.1 — publish richer status including node uptime
+import time as _time
+_start = _time.time()
